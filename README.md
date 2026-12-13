@@ -56,3 +56,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-vue-interface-framework) | [README](https://github.com/simoouahbiGHALINOA/eco-vue-interface-framework#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-vue-interface-framework/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌐 Vue Interface Framework
+
+**About 🔍:** Vue Interface Framework is an ECO-SYS project concept for 🧩 Languages and application stacks, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-vue-interface-framework/](https://simoouahbighalinoa.github.io/eco-vue-interface-framework/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧄
+
+🦚 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
