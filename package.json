@@ -1,5 +1,5 @@
 {
-  "name": "eco-vue-interface-framework",
+  "name": "@eco/vue-interface-framework",
   "version": "1.0.0",
   "private": true,
   "type": "module",
